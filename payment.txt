@@ -1,0 +1,5 @@
+Welcome to the payment page.
+Select your payment method.
+Enter payment details.
+Confirm your payment.
+Payment completed successfully.
