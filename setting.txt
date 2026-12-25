@@ -1,0 +1,6 @@
+Welcome to the settings page.
+Update your profile.
+Change your password.
+Manage notification preferences.
+Save your settings.
+Settings updated successfully.
